@@ -1,0 +1,15 @@
+srt-timing-checker 1.0.0
+File: examples/sample.srt
+Cues checked: 8
+Issues: 8 (3 errors, 5 warnings)
+
+[ERROR] Cue 2 (00:00:02,500 --> 00:00:04,500): overlaps previous cue (starts 0.500s before cue 1 ends)
+[WARNING] Cue 3 (00:00:05,000 --> 00:00:05,300): duration 0.300s is shorter than minimum 0.500s
+[WARNING] Cue 4 (00:00:06,000 --> 00:00:06,800): reading speed 45.0 chars/s exceeds maximum 20.0 chars/s (36 chars in 0.800s)
+[WARNING] Cue 5 (00:00:08,000 --> 00:00:16,500): duration 8.500s is longer than maximum 7.000s
+[ERROR] Cue 6 (00:00:07,000 --> 00:00:09,000): starts before previous cue (cue 5 starts at 00:00:08,000)
+[WARNING] Cue 7 (00:00:09,020 --> 00:00:11,000): gap to previous cue is only 0.020s (minimum 0.040s)
+[WARNING] Cue 9: sequence number 9 follows cue 7 (expected 8)
+[ERROR] Cue 9 (00:00:20,000 --> 00:00:22,000): subtitle text is empty
+
+Result: FAIL — 8 issues found (3 errors, 5 warnings)
